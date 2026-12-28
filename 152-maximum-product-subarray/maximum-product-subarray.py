@@ -1,13 +1,14 @@
 class Solution:
     def maxProduct(self, nums: list[int]) -> int:
         # If the array is empty, there's no product, though constraints say nums.length >= 1.
-        
+        if not nums:
+            return 0
 
         # Initialize max_so_far and min_so_far with the first element.
         # max_so_far tracks the maximum product ending at the current position.
         # min_so_far tracks the minimum product ending at the current position.
         # We need to track both because a negative number multiplied by another negative
-        # number can yield a large positive number.
+        # number can yield a large positive number. 
         max_so_far = nums[0]
         min_so_far = nums[0]
 
