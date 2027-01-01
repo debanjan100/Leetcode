@@ -3,7 +3,7 @@ class Solution:
         left, right = 1, n
         first_bad = n
         
-        while left <= right:
+        while left <= right: 
             mid = (left + right) // 2
             
             if isBadVersion(mid):
